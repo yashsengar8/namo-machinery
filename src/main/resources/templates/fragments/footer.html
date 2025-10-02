@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+</head>
+<body>
+<div th:fragment="footer">
+    <footer class="bg-gray-900 text-white py-8 mt-12">
+        <div class="max-w-6xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-8 text-center md:text-left">
+            
+            <!-- Company Info -->
+            <div>
+                <h3 class="text-lg font-semibold mb-2 text-yellow-400">Namo Machinery Mart</h3>
+                <p class="text-sm text-gray-300">
+                    Your trusted partner for sewing machines, embroidery machines, and garment finishing equipment in India.
+                </p>
+            </div>
+            
+            <!-- Quick Links -->
+            <div>
+                <h3 class="text-lg font-semibold mb-2 text-yellow-400">Quick Links</h3>
+                <ul class="space-y-2">
+                    <li><a th:href="@{/}" class="hover:text-yellow-300">Home</a></li>
+                    <li><a th:href="@{/products}" class="hover:text-yellow-300">Products</a></li>
+                    <li><a th:href="@{/contact}" class="hover:text-yellow-300">Contact Us</a></li>
+                </ul>
+            </div>
+            
+            <!-- Contact + Map -->
+            <div>
+                <h3 class="text-lg font-semibold mb-2 text-yellow-400">Find Us</h3>
+                <p class="text-sm text-gray-300 mb-2">📍 38/64, Bungalow Rd, Murungapalayam, Odakkadu, Tiruppur, Tamil Nadu 641602</p>
+                <p class="text-sm text-gray-300 mb-4">📞 096773 55099</p>
+                
+                <div class="rounded-lg overflow-hidden shadow-md">
+                  
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3914.994979623021!2d77.3318494748621!3d11.11375138905627!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba907aa3a4c9e13%3A0xaa3bf980d030113f!2s38%2C%20Bungalow%20Rd%2C%20Murungapalayam%2C%20Odakkadu%2C%20Tiruppur%2C%20Tamil%20Nadu%20641602%2C%20India!5e0!3m2!1sen!2sus!4v1759356291482!5m2!1sen!2sus"
+             width="100%" height="150"
+              style="border:0;" allowfullscreen="" loading="lazy" 
+              referrerpolicy="no-referrer-when-downgrade"></iframe>" 
+                        
+                </div>
+            </div>
+        </div>
+
+        <div class="mt-8 text-center border-t border-gray-700 pt-4 text-gray-400 text-sm">
+            &copy; 2025 Namo Machinery Mart. All rights reserved.
+        </div>
+    </footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Namo Machinery Mart</title>
+
+  <!-- Tailwind CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+
+  <!-- Your Custom CSS -->
+  <link th:href="@{/css/style.css}" rel="stylesheet">
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+  <!-- Navbar -->
+  <div th:replace="fragments/navbar :: navbar"></div>
+
+  <!-- Hero Section -->
+  <section class="relative bg-gradient-to-r from-yellow-400 via-yellow-300 to-yellow-200">
+    <div class="max-w-7xl mx-auto px-6 lg:px-12 py-20 lg:py-32 grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
+      
+      <!-- Left Content -->
+      <div class="text-center lg:text-left">
+        <div class="flex items-center justify-center lg:justify-start space-x-4 mb-6">
+          <img src="images/123.png" alt="Namo Machinery Mart Logo" class="h-16 md:h-20 object-contain">
+          <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold text-gray-900 leading-tight">
+            Namo Machinery Mart
+          </h1>
+        </div>
+
+        <p class="text-lg md:text-xl text-gray-800 leading-relaxed mb-8">
+          Your trusted partner for <span class="font-semibold text-gray-900">sewing machines</span>, 
+          <span class="font-semibold text-gray-900">embroidery machines</span>, and 
+          <span class="font-semibold text-gray-900">garment finishing equipment</span> in India.
+        </p>
+
+        <div class="space-x-4">
+          <a href="/products" class="px-8 py-3 bg-gray-900 hover:bg-gray-800 text-white font-semibold rounded-lg shadow-md transition">
+            View Products
+          </a>
+          <a href="/contact" class="px-8 py-3 bg-white hover:bg-gray-100 text-gray-900 font-semibold rounded-lg shadow-md transition">
+            Contact Us
+          </a>
+        </div>
+      </div>
+
+      <!-- Right Image -->
+      <div class="hidden lg:block">
+        <img src="images/finishingEquipment/Stain-Removing-Machine.jpg" alt="Featured Product" class="rounded-xl shadow-lg w-full object-contain">
+      </div>
+    </div>
+  </section>
+
+  <!-- Promotional Banner Slider -->
+  <section class="relative bg-yellow-200 py-10 shadow-md">
+    <div class="max-w-6xl mx-auto px-4 text-center">
+      <div id="bannerSlider" class="relative overflow-hidden rounded-lg">
+        
+        <!-- Slide 1 -->
+        <div class="slide hidden">
+          <img src="images/jackswing/A5E.png" alt="Jack Sewing Machine" class="mx-auto h-48 md:h-64 object-contain">
+          <h2 class="text-2xl md:text-3xl font-bold mt-4 text-gray-900">🎉 20% OFF Jack Sewing Machines 🎉</h2>
+          <p class="mt-2 text-lg">High-speed and reliable for tailoring units.</p>
+          <a href="/products#jack" class="inline-block mt-4 px-6 py-2 bg-gray-900 text-white rounded-lg hover:bg-gray-800 transition">Learn More</a>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="slide hidden">
+          <img src="images/UME/fwseriesimg.jfif.jpg" alt="UME Embroidery Machine" class="mx-auto h-48 md:h-64 object-contain">
+          <h2 class="text-2xl md:text-3xl font-bold mt-4 text-gray-900">✨ 30% OFF UME Embroidery Machines ✨</h2>
+          <p class="mt-2 text-lg">Advanced multi-head embroidery technology.</p>
+          <a href="/products#ume" class="inline-block mt-4 px-6 py-2 bg-gray-900 text-white rounded-lg hover:bg-gray-800 transition">Learn More</a>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="slide hidden">
+          <img src="images/finishingEquipment/Stain-Removing-Machine.jpg" alt="Garment Finishing Equipment" class="mx-auto h-48 md:h-64 object-contain">
+          <h2 class="text-2xl md:text-3xl font-bold mt-4 text-gray-900">🔥 Free Servicing on Finishing Equipment 🔥</h2>
+          <p class="mt-2 text-lg">Perfect garment finishing solutions.</p>
+          <a href="/products#finishing" class="inline-block mt-4 px-6 py-2 bg-gray-900 text-white rounded-lg hover:bg-gray-800 transition">Learn More</a>
+        </div>
+
+        <!-- Slide 4 -->
+        <div class="slide hidden">
+          <img src="images/ServoIndustrial/Servo1PhaseStabiliser.png" alt="Servo Stabilisers" class="mx-auto h-48 md:h-64 object-contain">
+          <h2 class="text-2xl md:text-3xl font-bold mt-4 text-gray-900">⚡ 15% OFF Servo Industrial Stabilisers ⚡</h2>
+          <p class="mt-2 text-lg">Ensuring smooth and uninterrupted performance.</p>
+          <a href="/products#servo" class="inline-block mt-4 px-6 py-2 bg-gray-900 text-white rounded-lg hover:bg-gray-800 transition">Learn More</a>
+        </div>
+
+      </div>
+
+      <!-- Slider Nav -->
+      <div class="flex justify-center space-x-4 mt-6">
+        <button onclick="prevSlide()" class="px-4 py-2 bg-gray-800 text-white rounded hover:bg-gray-700">⟨ Prev</button>
+        <button onclick="nextSlide()" class="px-4 py-2 bg-gray-800 text-white rounded hover:bg-gray-700">Next ⟩</button>
+      </div>
+
+      <!-- Dots -->
+      <div id="dots" class="flex justify-center mt-4 space-x-2"></div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="py-16">
+    <div class="max-w-5xl mx-auto px-6 text-center md:text-left">
+      <h2 class="text-3xl md:text-4xl font-semibold text-gray-800 mb-6">About Us</h2>
+      <p class="text-lg md:text-xl leading-relaxed mb-4 text-gray-700">
+        Welcome to Namo Machinery Mart, your trusted partner for sewing machines, embroidery machines, and garment finishing equipment in India. 
+      </p>
+      <ul class="list-disc list-inside mt-4 space-y-2 text-gray-700 text-lg">
+        <li>Jack Sewing Machines – Reliable, high-speed, and durable</li>
+        <li>UME Embroidery Machines – Advanced multi-head embroidery</li>
+        <li>Finishing Equipment – Professional garment finishing solutions</li>
+        <li>Servo Industrial Stabilisers – Ensuring smooth and uninterrupted performance</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="bg-gray-100 py-16">
+    <div class="max-w-4xl mx-auto px-6 text-center">
+      <h2 class="text-2xl md:text-3xl font-semibold mb-6">Get in Touch</h2>
+      <p class="text-lg mb-2">📍 38/64, Bungalow Rd, Murungapalayam, Odakkadu, Tiruppur, Tamil Nadu 641602</p>
+      <p class="text-lg">📞 096773 55099</p>
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <div th:replace="fragments/whychoose :: whychoose"></div>
+
+  <!-- Footer -->
+  <div th:replace="fragments/footer :: footer"></div>
+
+  <script th:src="@{/js/script.js}"></script>
+</body>
+</html>
+

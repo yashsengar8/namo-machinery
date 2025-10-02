@@ -1,0 +1,10 @@
+/* Custom overrides */
+.hero-bg {
+  background: url('/images/123.jpg') no-repeat center center;
+  background-size: cover;
+  height: 500px;
+  position: relative;
+  color: white;
+  display: flex;
+  align-items: center;
+}

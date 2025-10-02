@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Namo Machinery Mart - Products</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+</head>
+<body class="bg-gray-50">
+  
+  <!-- Navbar -->
+  <div th:replace="fragments/navbar :: navbar"></div>
+
+  <section class="max-w-6xl mx-auto px-6 py-12">
+    <h1 class="text-4xl font-bold text-yellow-600 mb-12 text-center">Our Products</h1>
+
+<!-- Jack Sewing Machines -->
+<div id="jack" class="mb-16 bg-white shadow-lg rounded-lg p-8">
+  <h2 class="text-3xl font-semibold text-gray-800 mb-4">Jack Sewing Machines</h2>
+  
+  <!-- Image Slider -->
+  <div class="relative w-full md:w-1/2 mx-auto">
+    <img id="jackImage" th:src="@{/images/jackswing/A5E.png}" alt="Jack Sewing Machine"
+         class="w-full rounded mb-6 object-contain h-64">
+    
+    <!-- Prev Button -->
+    <button onclick="prevImage('jack')" 
+            class="absolute top-1/2 left-0 transform -translate-y-1/2 bg-gray-800 text-white px-3 py-2 rounded-r">
+      ⟨
+    </button>
+    
+    <!-- Next Button -->
+    <button onclick="nextImage('jack')" 
+            class="absolute top-1/2 right-0 transform -translate-y-1/2 bg-gray-800 text-white px-3 py-2 rounded-l">
+      ⟩
+    </button>
+  </div>
+
+  <p class="text-lg mb-4">
+    Jack is a world-renowned leader in industrial sewing machinery, offering lockstitch, overlock, heavy-duty, zigzag, and specialty machines.
+    Their products combine high precision, reliability, smart automation, and energy efficiency.
+  </p>
+  <h3 class="text-xl font-semibold text-gray-700 mb-2">Why Choose Jack?</h3>
+  <ul class="list-disc list-inside space-y-1 mb-4">
+    <li>Advanced automation features: auto thread trimmers, AI support, voice guidance</li>
+    <li>Low power consumption with energy-saving motors</li>
+    <li>Wide model range from Jack F5 to A10+ touch-screen machines</li>
+    <li>Robust build quality for heavy workloads</li>
+  </ul>
+  <p class="mb-6">Applications: Garments, leather, upholstery, and any high-precision sewing tasks.</p>
+  <a th:href="@{/}" class="inline-block px-6 py-2 bg-yellow-500 text-white rounded hover:bg-yellow-600">Back to Home</a>
+</div>
+
+<!-- UME Embroidery Machines -->
+<div id="ume" class="mb-16 bg-gray-100 shadow-md rounded-lg p-8">
+  <h2 class="text-3xl font-semibold text-gray-800 mb-6 text-center md:text-left">UME Embroidery Machines</h2>
+  
+  <!-- Responsive Image Slider -->
+  <div class="relative w-full md:w-2/3 mx-auto mb-6">
+    <img id="umeImage" th:src="@{/images/UME/fwseriesimg.jfif.jpg}" 
+         alt="UME Embroidery Machine"
+         class="w-full h-64 md:h-80 object-contain rounded shadow-md">
+
+    <!-- Prev Button -->
+    <button onclick="prevImage('ume')" 
+            class="absolute top-1/2 left-0 transform -translate-y-1/2 
+                   bg-gray-800 text-white px-3 py-2 rounded-r opacity-75 hover:opacity-100">
+      ⟨
+    </button>
+
+    <!-- Next Button -->
+    <button onclick="nextImage('ume')" 
+            class="absolute top-1/2 right-0 transform -translate-y-1/2 
+                   bg-gray-800 text-white px-3 py-2 rounded-l opacity-75 hover:opacity-100">
+      ⟩
+    </button>
+  </div>
+
+  <!-- Text Content -->
+  <p class="text-lg mb-4 text-gray-700 text-center md:text-left">
+    UME offers computerized embroidery machines for flats, caps, ready garments, and blouses —
+    serving hobbyists and industrial users.
+  </p>
+
+  <h3 class="text-xl font-semibold text-gray-700 mb-2">Why Choose UME?</h3>
+  <ul class="list-disc list-inside space-y-1 mb-4 text-gray-700">
+    <li>Up to 1,000 stitches per minute</li>
+    <li>Universal power supply (110V/60Hz – 200V/50Hz)</li>
+    <li>USB, LAN, wireless input options</li>
+    <li>User-friendly interface, suitable for all skill levels</li>
+  </ul>
+
+  <p class="mb-6 text-gray-700">
+    Applications: Garment exporters, boutique businesses, caps & hats embroidery, fashion houses.
+  </p>
+
+  <!-- Back to Home Button -->
+  <div class="text-center md:text-left">
+    <a th:href="@{/}" 
+       class="inline-block px-6 py-2 bg-yellow-500 text-white rounded hover:bg-yellow-600">
+      Back to Home
+    </a>
+  </div>
+</div>
+
+<!-- Finishing Equipment (Elpro) -->
+<div id="finishing" class="mb-16 bg-white shadow-lg rounded-lg p-8">
+  <h2 class="text-3xl font-semibold text-gray-800 mb-6 text-center md:text-left">
+    Finishing Equipment (Elpro)
+  </h2>
+
+  <!-- Responsive Image Slider -->
+  <div class="relative w-full md:w-2/3 mx-auto mb-6">
+    <img id="finishingImage" th:src="@{/images/finishingEquipment/Stain-Removing-Machine.jpg}" 
+         alt="Finishing Equipment"
+         class="w-full h-64 md:h-80 object-contain rounded shadow-md">
+
+    <!-- Prev Button -->
+    <button onclick="prevImage('finishing')" 
+            class="absolute top-1/2 left-0 transform -translate-y-1/2 
+                   bg-gray-800 text-white px-3 py-2 rounded-r opacity-75 hover:opacity-100">
+      ⟨
+    </button>
+
+    <!-- Next Button -->
+    <button onclick="nextImage('finishing')" 
+            class="absolute top-1/2 right-0 transform -translate-y-1/2 
+                   bg-gray-800 text-white px-3 py-2 rounded-l opacity-75 hover:opacity-100">
+      ⟩
+    </button>
+  </div>
+
+  <!-- Content -->
+  <p class="text-lg mb-4 text-gray-700 text-center md:text-left">
+    Elpro offers Portable Steam Generators, Vacuum Ironing Tables, and Stain Removing Machines 
+    for garment finishing and presentation.
+  </p>
+
+  <h3 class="text-xl font-semibold text-gray-700 mb-2">Why Elpro?</h3>
+  <ul class="list-disc list-inside space-y-1 mb-4 text-gray-700">
+    <li>Reliable and easy to maintain</li>
+    <li>Compact, flexible steam generators</li>
+    <li>Vacuum ironing tables with sharper presses</li>
+    <li>Safe, efficient stain removal systems</li>
+  </ul>
+
+  <p class="mb-6 text-gray-700">
+    Applications: Ensures garments are pressed, wrinkle-free, and spotless before dispatch.
+  </p>
+
+  <!-- Back to Home Button -->
+  <div class="text-center md:text-left">
+    <a th:href="@{/}" 
+       class="inline-block px-6 py-2 bg-yellow-500 text-white rounded hover:bg-yellow-600">
+      Back to Home
+    </a>
+  </div>
+</div>
+
+<!-- Servo Industrial Stabilisers -->
+<div id="servo" class="mb-16 bg-gray-100 shadow-md rounded-lg p-8">
+  <h2 class="text-3xl font-semibold text-gray-800 mb-6 text-center md:text-left">
+    Servo Industrial Stabilisers
+  </h2>
+
+  <!-- Responsive Image Slider -->
+  <div class="relative w-full md:w-2/3 mx-auto mb-6">
+    <img id="servoImage" th:src="@{/images/ServoIndustrial/Servo1PhaseStabiliser.png}" 
+         alt="Servo Stabilisers"
+         class="w-full h-64 md:h-80 object-contain rounded shadow-md">
+
+    <!-- Prev Button -->
+    <button onclick="prevImage('servo')" 
+            class="absolute top-1/2 left-0 transform -translate-y-1/2 
+                   bg-gray-800 text-white px-3 py-2 rounded-r opacity-75 hover:opacity-100">
+      ⟨
+    </button>
+
+    <!-- Next Button -->
+    <button onclick="nextImage('servo')" 
+            class="absolute top-1/2 right-0 transform -translate-y-1/2 
+                   bg-gray-800 text-white px-3 py-2 rounded-l opacity-75 hover:opacity-100">
+      ⟩
+    </button>
+  </div>
+
+  <!-- Content -->
+  <p class="text-lg mb-4 text-gray-700 text-center md:text-left">
+    Servo-controlled voltage stabilisers from Atandra (Krykard) ensure precision power regulation 
+    for industrial machinery.
+  </p>
+
+  <h3 class="text-xl font-semibold text-gray-700 mb-2">Why Servo Stabilisers?</h3>
+  <ul class="list-disc list-inside space-y-1 mb-4 text-gray-700">
+    <li>Protects machines from voltage fluctuations, surges, phase issues</li>
+    <li>Digital monitoring with comprehensive protections</li>
+    <li>High efficiency (&gt;97%) with rugged design</li>
+    <li>Available in 1-phase, 2-phase, and 3-phase versions</li>
+  </ul>
+
+  <p class="mb-6 text-gray-700">
+    Applications: Sewing lines, embroidery setups, finishing machinery, CNC textile machines, printing presses.
+  </p>
+
+  <!-- Back to Home Button -->
+  <div class="text-center md:text-left">
+    <a th:href="@{/}" 
+       class="inline-block px-6 py-2 bg-yellow-500 text-white rounded hover:bg-yellow-600">
+      Back to Home
+    </a>
+  </div>
+</div>
+
+  </section>
+
+  <!-- Why Choose Us -->
+  <div th:replace="fragments/whychoose :: whychoose"></div>
+
+  <!-- Footer -->
+  <div th:replace="fragments/footer :: footer"></div>
+
+  <!-- Scripts -->
+  
+  <script th:src="@{/js/product.js}"></script>
+
+</body>
+</html>
+

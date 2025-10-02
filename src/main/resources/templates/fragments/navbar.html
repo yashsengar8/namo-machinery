@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+</head>
+<body>
+    <div th:fragment="navbar">
+        <nav class="bg-gray-900 text-white px-6 py-4 flex justify-between items-center shadow-md">
+            
+            <!-- Logo + Brand -->
+            <div class="flex items-center space-x-3">
+                <a th:href="@{/}">
+                    <img src="/images/123.png" alt="Namo Logo" class="h-10 w-auto">
+                </a>
+                <a href="/" class="text-2xl font-bold text-yellow-400">Namo Machinery Mart</a>
+            </div>
+
+            <!-- Navigation Links -->
+            <div class="space-x-6">
+                <a th:href="@{/}" class="hover:text-yellow-300">Home</a>
+                <a th:href="@{/products}" class="hover:text-yellow-300">Products</a>
+                <a th:href="@{/contact}" class="hover:text-yellow-300">Contact Us</a>
+            </div>
+        </nav>
+    </div>
+</body>
+</html>
